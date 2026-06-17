@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Bob Tingle",
+  "universe": "DW1 · Dayworld",
+  "emergence": "natural",
+  "moniker": "⟦Bob Tingle:DW1:6fd826⟧",
+  "carbon": "bob-tingle.carbon.tiff (TIFF)",
+  "silicon": "bob-tingle.silicon.png (PNG)",
+  "seal_sha256": "750ab70bc411d4ae9a36e730a05f363611b9e8ee4f870aee5b69cbc54c139b5b",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

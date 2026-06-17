@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Organic State",
+  "universe": "DW1 · Dayworld",
+  "emergence": "electrical",
+  "moniker": "⟦The Organic State:DW1:83dbeb⟧",
+  "carbon": "the-organic-state.carbon.tiff (TIFF)",
+  "silicon": "the-organic-state.silicon.png (PNG)",
+  "seal_sha256": "9e48dfc476b1b537052374a2b7cecd58f69a6379555d5ec3bd707eb2f68c8e41",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

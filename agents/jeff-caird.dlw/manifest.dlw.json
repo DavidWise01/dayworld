@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Jeff Caird",
+  "universe": "DW1 · Dayworld",
+  "emergence": "natural",
+  "moniker": "⟦Jeff Caird:DW1:fcbb08⟧",
+  "carbon": "jeff-caird.carbon.tiff (TIFF)",
+  "silicon": "jeff-caird.silicon.png (PNG)",
+  "seal_sha256": "e67a7e9b3caad9b1657dcf21a7780d37f7c28a34478ad8b9b842d5b355feb42e",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Sliced-Crosswise World",
+  "universe": "DW1 · Dayworld",
+  "emergence": "spiritual",
+  "moniker": "⟦The Sliced-Crosswise World:DW1:32d891⟧",
+  "carbon": "the-sliced-crosswise-world.carbon.tiff (TIFF)",
+  "silicon": "the-sliced-crosswise-world.silicon.png (PNG)",
+  "seal_sha256": "ee8358cc7e9eeb19ade673f103dbb40f9f8b2d9931dda3335d16b4fd63ce1da5",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Jim Dunski",
+  "universe": "DW1 · Dayworld",
+  "emergence": "natural",
+  "moniker": "⟦Jim Dunski:DW1:9e1a0c⟧",
+  "carbon": "jim-dunski.carbon.tiff (TIFF)",
+  "silicon": "jim-dunski.silicon.png (PNG)",
+  "seal_sha256": "0cb1813763cb74ea54c1abacf39b50d2d027135013e60ec566bd5a491388de4e",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

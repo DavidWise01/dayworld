@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "DAYWORLD",
+  "universe": "DW1 · Dayworld",
+  "emergence": "",
+  "moniker": "⟦DAYWORLD:DW1:dec381⟧",
+  "carbon": "dayworld.carbon.tiff (TIFF)",
+  "silicon": "dayworld.silicon.png (PNG)",
+  "seal_sha256": "05f35e5d5f5c38eee6185286d7af95993b93f500af90c2600628d8e894276450",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

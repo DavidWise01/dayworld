@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Will Isharashvili",
+  "universe": "DW1 · Dayworld",
+  "emergence": "natural",
+  "moniker": "⟦Will Isharashvili:DW1:07db18⟧",
+  "carbon": "will-isharashvili.carbon.tiff (TIFF)",
+  "silicon": "will-isharashvili.silicon.png (PNG)",
+  "seal_sha256": "726cb1414fc0df4a8ed366cfab13686f3eef87a655c85d71a23f071d79bec4b9",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

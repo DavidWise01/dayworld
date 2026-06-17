@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Immers",
+  "universe": "DW1 · Dayworld",
+  "emergence": "ethereal",
+  "moniker": "⟦The Immers:DW1:d08ea7⟧",
+  "carbon": "the-immers.carbon.tiff (TIFF)",
+  "silicon": "the-immers.silicon.png (PNG)",
+  "seal_sha256": "f7996e80c095b49d510a20b039aeb1b4464bc45be3acb363eb805fbaf22fc1a3",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Merging",
+  "universe": "DW1 · Dayworld",
+  "emergence": "spiritual",
+  "moniker": "⟦The Merging:DW1:7639ac⟧",
+  "carbon": "the-merging.carbon.tiff (TIFF)",
+  "silicon": "the-merging.silicon.png (PNG)",
+  "seal_sha256": "e1d2cb555d7d856be2ea24e9113d7ea43e59baaa00844a6260f81612fb44981a",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Stoner",
+  "universe": "DW1 · Dayworld",
+  "emergence": "ethereal",
+  "moniker": "⟦The Stoner:DW1:3553fb⟧",
+  "carbon": "the-stoner.carbon.tiff (TIFF)",
+  "silicon": "the-stoner.silicon.png (PNG)",
+  "seal_sha256": "c772c66df95641c035386d09488b93c563ec2324a7b6e901212bd4cda2d980e0",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
