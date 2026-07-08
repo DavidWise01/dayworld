@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 657
+slug  : dayworld
+seal  : 05f35e5d5f5c38eee6185286d7af95993b93f500af90c2600628d8e894276450
+prev  : 6c113c7cd3a2cbd32b9ea77ea43a3ac92188f96311d2d8216656b6c802067a0c
+link  : 8abb089be9d3d3af5680af44726d83cc7903ef47ae7ddd7cdae3a5097a348f8f
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
